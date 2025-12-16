@@ -1,6 +1,6 @@
 # python-cf
 
-Eine einfache Python-Anwendung für SAP BTP Cloud Foundry.
+Eine einfache Python-Anwendung für SAP BTP Cloud Foundry (Basiert zum größten Teil auf [diesem](https://developers.sap.com/tutorials/btp-cf-buildpacks-python-create..html) Tutorial).
 
 ## Voraussetzungen
 
