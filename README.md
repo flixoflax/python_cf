@@ -77,7 +77,7 @@ Die Anwendung wird unter der generierten Route verfügbar sein (siehe Console-Ou
 
 Enthält die Cloud Foundry Deployment-Konfiguration:
 
-- App-Name: `python_cf`
+- App-Name: `cf_python`
 - Memory: 128M
 - Buildpack: `python_buildpack`
 
@@ -89,17 +89,17 @@ Spezifiziert die Python-Version für das CF Buildpack: `python-3.11.x`
 
 ```bash
 # App-Status prüfen
-cf app python_cf
+cf app cf_python
 
 # Logs anzeigen
-cf logs python_cf --recent
+cf logs cf_python --recent
 
 # App stoppen
-cf stop python_cf
+cf stop cf_python
 
 # App starten
-cf start python_cf
+cf start cf_python
 
 # App löschen
-cf delete python_cf
+cf delete cf_python
 ```
