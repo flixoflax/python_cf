@@ -40,7 +40,7 @@ uv run ruff check --fix .
 Cloud Foundry benötigt eine `requirements.txt`:
 
 ```bash
-uv pip compile pyproject.toml -o requirements.txt
+uv pip compile pyproject.toml -o requirements.txt --no-annotate --no-header
 ```
 
 **Wichtig:** Nach jeder Änderung der Dependencies muss `requirements.txt` neu generiert werden.
